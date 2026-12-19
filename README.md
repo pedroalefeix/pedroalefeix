@@ -1,8 +1,8 @@
-<h1>Hello, virtual friend! 👋</h1>
+<h1>Hello 👋</h1>
 
 <p>Nice to meet you.</p>
 
-<h2>I'm Pedro, and welcome to my <i>House of Code</i></h2>
+<h2>I'm Pedro, and welcome to my page</h2>
 
 <p>This is a space where I share my projects from the ongoing journey of self-improvement. Feel free to contribute to the exchange of knowledge, and let’s grow together!</p>
 
